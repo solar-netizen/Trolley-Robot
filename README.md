@@ -1,9 +1,8 @@
 # Trolley Robot Project
 
 ## Idea:
-  - A wheeled robot that, when commanded, can lift up a trolley (1-2kg simulation load for the miniature prototype).
-  - The robot follows the operator while keeping a distance.
-  - The operator can tell the robot to ascend/descend the load.
+- Have the robot follow the operator who holds the beacon.
+- Robot is able to dodge obstacles when it encounters them while following operator.
 
 ## Goals
 
